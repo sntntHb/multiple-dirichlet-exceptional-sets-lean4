@@ -1,5 +1,8 @@
 # FORM-20711: Resolutions of Open Problems on Wiman's Inequality and Multiple Dirichlet Series
 
+[![unsolved-science PR #4881](https://img.shields.io/badge/unsolved--science-PR%20%234881-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4881)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](MultipleDirichletExceptionalSets.lean)
+
 This directory contains complete, formally verified resolutions of three open problems from:
 
 > A. I. Bandura, T. M. Salo, O. B. Skaskiv, *"Erdős-Macintyre type theorem's for multiple Dirichlet series: exceptional sets and open problems"*, *Matematychni Studii* **58**(2) (2022/2023), pp. 212–221, DOI `10.30970/ms.58.2.212-221`.
