@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4881](https://img.shields.io/badge/unsolved--science-PR%20%234881-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4881)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](MultipleDirichletExceptionalSets.lean)
+[![Verify Lean 4](https://github.com/sntntHb/multiple-dirichlet-exceptional-sets-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/multiple-dirichlet-exceptional-sets-lean4/actions/workflows/verify.yml)
 
 This directory contains complete, formally verified resolutions of three open problems from:
 

@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20711: Resolutions of Open Problems on Wiman's Inequality and Multiple Dirichlet Series",
+  "description": "Lean 4 (v4.36.0) resolution of Ostrovskii Problem 1, Question 1 (eps > 1/2), and Conjecture 2 (Bandura-Salo-Skaskiv, Mat. Stud. 58(2))",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
