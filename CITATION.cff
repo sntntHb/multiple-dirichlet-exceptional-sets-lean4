@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/multiple-dirichlet-exceptional-sets
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25075978"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25075978"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25075977"
+    description: "Zenodo concept DOI (all versions)"
